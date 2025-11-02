@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Part 2 – jQuery Effects</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="script.js"></script>
+    <style>
+        #ghostImg {
+            display: block;
+            margin: 20px auto;
+            width: 200px;
+            height: 200px;
+            object-fit: contain;
+            background-color: #eee;
+            border-radius: 10px;
+            opacity: 1;
+            visibility: hidden;
+        }
+
+        #panel {
+            display: none;
+            background: #ddd;
+            padding: 15px;
+            width: 300px;
+            margin: 10px auto;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="index.html">Part 1</a>
+        <a href="effects.html">Part 2</a>
+        <a href="dom.html">Part 3</a>
+        <a href="animation.html">Part 4</a>
+        <a href="project.html">Part 5</a>
+    </nav>
+
+    <div class="container">
+        <h2>Part 2. jQuery Effects</h2>
+
+        <h3>Task 2: Hide / Show</h3>
+        <p id="para">This paragraph can be hidden or shown.</p>
+        <button id="hideBtn">Hide</button>
+        <button id="showBtn">Show</button>
+
+        <h3>Task 3: Fade Methods</h3>
+        <img id="ghostImg" src="img/ghost.png" alt="Ghost">
+        <button id="fadeOutBtn">Fade Out</button>
+        <button id="fadeInBtn">Fade In</button>
+
+        <h3>Task 4: Slide Methods</h3>
+        <div id="panel">This is a sliding panel content.</div>
+        <button id="slideUpBtn">Slide Up</button>
+        <button id="slideDownBtn">Slide Down</button>
+    </div>
+</body>
+</html>
